@@ -1,35 +1,37 @@
-# Hi there, I'm Andreea 👋
-**DevOps Engineer → AI/ML Postgraduate Candidate → Aspiring AI/ML Engineer in Healthcare**
+# Hi, I'm Andreea
 
-I build scalable cloud infrastructures, improve delivery pipelines, and help bring ML workflows into production.
+**AI Engineer | Building reliable AI systems | Author of [Signal from a Noisy Life](https://andreeaitu.substack.com/)**
 
----
+I'm a Platform Engineer who builds with AI. I started in DevOps, and it still shapes how I look at AI, because a good demo is only the beginning. I care about what comes after it: whether it stays reliable, what it costs, and how you know when it's wrong.
 
-### 👩‍💻 About Me
-- 🎓 Currently pursuing **Applied Artificial Intelligence/ML Postgraduate** studies
-- 💡 Interested in **MLOps**, **NLP**, and **Computer Vision** (Deep Learning / Transformers)
-- 🤝 Collaboration-first: clear handoffs between **dev** and **ops**
+## What I work on
 
----
+- **AI engineering:** LLM apps, RAG, agents, evals and guardrails
+- **The platform:** Kubernetes, model serving, gateways, cost and observability
+- **MLOps and LLMOps:** CI/CD for AI, monitoring and rollouts
 
-### 🚀 What I Do
-- ☁️ Build and operate **cloud-based platforms** (Azure / AWS / GCP)
-- 🐳 Run container platforms with **Kubernetes** (GKE / AKS / EKS) + **Docker/Podman**
-- 🔁 Infrastructure as Code with **Terraform** + **Azure Bicep**
-- 🔄 GitOps with **Argo CD** + **Flux**
-- 🧩 Ship automation with **Go** + **Bash**, enabling repeatable deployments
+## Tools I use
 
----
+| Area | Tools |
+|---|---|
+| **AI and search** | Python, Ollama, OpenSearch, Weaviate, Hugging Face Transformers, scikit-learn, TensorFlow |
+| **Cloud and containers** | Azure, AWS, GCP, Kubernetes (AKS, EKS, GKE), Docker, Podman, KEDA |
+| **Infrastructure and delivery** | Terraform, Azure Bicep, Argo CD, Flux, GitHub Actions, GitLab CI, Azure DevOps |
+| **Observability** | Prometheus, Grafana |
+| **Languages** | Python, Go, Bash |
 
-### 🚀 Advanced Technologies
-- 🐍 **Python (Data / NLP / CV)**: Pandas, NumPy, scikit-learn, Tensorflow, Hugging Face Transformers, OpenCV, MediaPipe, Ultralytics YOLO (YOLOv5/YOLOv8)
-- 📈 **Event-driven autoscaling**: KEDA + RabbitMQ (queue-based scaling for Kubernetes workloads)
-- 📊 **Observability**: Prometheus, Grafana (metrics, dashboards, alerting)
-- 🧩 **Microservices**: containerized service design, deployment automation, service-to-service communication
-- 🔄 **CI/CD**: Azure DevOps, GitLab CI, GitHub Actions
+## Writing
 
----
+I write about AI engineering from the platform up, in plain words:
 
-### 🔗 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_PROFILE)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+- [From DevOps to AI Engineering](https://andreeaitu.substack.com/p/the-tech-from-devops-to-ai-engineering)
+- [What RAG Is, and How It Finds Things](https://andreeaitu.substack.com/p/what-rag-is-and-how-it-finds-things)
+- [Better Search, Measured and Fast](https://andreeaitu.substack.com/p/better-search-measured-and-fast)
+
+## Background
+
+Postgraduate degree in Applied AI, and a DevOps and platform engineering background.
+
+## Connect
+
+[Substack](https://andreeaitu.substack.com/)
